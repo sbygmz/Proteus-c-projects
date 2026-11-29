@@ -1,0 +1,11 @@
+# Keil uVision 临时/中间文件
+*.uvguix.*
+*.uvgui.*
+*.bak
+*.lst
+*.obj
+*.m51
+*.lnp
+*.dep
+*.iex
+*.build_log.htm
